@@ -46,3 +46,12 @@ Puzzle: Inteligecia-Sabiduria
 ![[Pasted image 20260922163931.png]]![[Sin título.jpg]]
 
 
+### CASTILLO FIONA
+
+La idea es que Fiona no está encerrada, está viviendo con la dragona (Daisy). El castillo está lleno de puzzles y pruebas para evitar que los aventureros lleguen a Fiona, y la dragona, intenta fastidiarles usando sus poderes de dragon o intentando manipularlos en su forma humana.
+
+Para el loot: (probar que ellos hagan un poco del trabajo creativo)
+"¿Que crees que encontraras?"
+
+Pruebas en salas:
+- Separarlos?
