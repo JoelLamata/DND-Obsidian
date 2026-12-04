@@ -55,3 +55,12 @@ Para el loot: (probar que ellos hagan un poco del trabajo creativo)
 
 Pruebas en salas:
 - Separarlos?
+
+Salas:
+- Entrada
+- Sala con un cofre al final y varias estatuas con equipamiento mirando el cofre
+- Una sala con instrumentos y partituras
+- Habitación de FIona
+- Sala de estar con un gran balcon, aquí es donde Daisy los deja para ir a buscar a Fiona, pero es una trampa donde se transforma
+- Usar el criptico de hoy como puzzle
+- Un baño que conecta con las cuevas que hay hacia el foso
